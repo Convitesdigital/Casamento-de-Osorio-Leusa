@@ -511,6 +511,7 @@
 
       <div class="photo-box">
 
+      
       </div>
 
       <div class="story">
@@ -710,13 +711,22 @@
 
       }
 
-      let message =
-      `Olá! Meu nome é ${name} e gostaria de oferecer o seguinte presente: ${finalGift}`;
+
+         let mensagem =
+`💍 *CONFIRMAÇÃO DE PRESENÇA*
+
+👤 Nome: ${name}
+
+🎁 Presente:
+${gift}
+
+✍ Outro Presente:
+${custom}`;
 
       let phone = "258848765020";
 
       let url =
-      `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+      `https://wa.me/${phone}?text=${encodeURIComponent(mensagem)}`;
 
       window.open(url, "_blank");
 
